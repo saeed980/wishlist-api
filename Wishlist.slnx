@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WishlistApi.Tests/WishlistApi.Tests.csproj" />
+  <Project Path="WishlistApi/WishlistApi.csproj" />
+</Solution>
